@@ -224,3 +224,5 @@ git push -u origin main
 **Розроблено**: GitHub Copilot  
 **Дата**: Грудень 2025  
 **Версія**: 1.0.0
+#   c j u - l e g a l - s i t e  
+ 
