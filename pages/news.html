@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Новини та оновлення від Юридичного управління Збройних Сил України">
+    <title>Новини | Юридичне управління ЗСУ</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <a href="#main" class="skip-to-main">Перейти до основного вмісту</a>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-balance-scale"></i>
+                Юридичне управління ЗСУ
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Головна</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Про нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="news.html">Новини</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="documents.html">Документи</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacts.html">Контакти</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title">Новини та оновлення</h1>
+                <p class="section-subtitle">Проводьте в курсі найважливіших подій та змін у Юридичному управлінні ЗСУ</p>
+
+                <!-- News Filter -->
+                <div class="mt-4 mb-4">
+                    <div class="d-flex gap-2 flex-wrap">
+                        <button class="btn btn-outline-primary active" onclick="filterNews('all')">Всі новини</button>
+                        <button class="btn btn-outline-primary" onclick="filterNews('updates')">Оновлення</button>
+                        <button class="btn btn-outline-primary" onclick="filterNews('events')">Заходи</button>
+                        <button class="btn btn-outline-primary" onclick="filterNews('cooperation')">Співпраця</button>
+                    </div>
+                </div>
+
+                <!-- News Grid -->
+                <div class="news-grid" id="newsContainer">
+                    <!-- News Item 1 -->
+                    <article class="card article-card" data-category="updates">
+                        <div class="card-header">
+                            <h3 class="card-title" style="margin: 0; color: var(--text-light);">Оновлення нормативної бази</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-date"><i class="fas fa-calendar"></i> 1 грудня 2025</p>
+                            <p class="card-text">
+                                Юридичне управління впровадило оновлену нормативну базу, яка підвищує ефективність правового 
+                                забезпечення діяльності ЗСУ. Нові положення спрощують процедури координації з міжнародними партнерами.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <small class="text-muted"><i class="fas fa-tag"></i> Оновлення</small>
+                        </div>
+                    </article>
+
+                    <!-- News Item 2 -->
+                    <article class="card article-card" data-category="events">
+                        <div class="card-header">
+                            <h3 class="card-title" style="margin: 0; color: var(--text-light);">Підвищення кваліфікації юристів</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-date"><i class="fas fa-calendar"></i> 25 листопада 2025</p>
+                            <p class="card-text">
+                                Фахівці Юридичного управління пройшли спеціалізовані курси повищення кваліфікації у сфері 
+                                міжнародного гуманітарного права. Навчання проводилось у співпраці з Червоним Хрестом.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <small class="text-muted"><i class="fas fa-tag"></i> Заходи</small>
+                        </div>
+                    </article>
+
+                    <!-- News Item 3 -->
+                    <article class="card article-card" data-category="cooperation">
+                        <div class="card-header">
+                            <h3 class="card-title" style="margin: 0; color: var(--text-light);">Міжнародна співпраця</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-date"><i class="fas fa-calendar"></i> 15 листопада 2025</p>
+                            <p class="card-text">
+                                Укладена угода про співпрацю з юридичними органами партнерських держав у сфері правової підтримки 
+                                та гарантування дотримання міжнародного гуманітарного права.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <small class="text-muted"><i class="fas fa-tag"></i> Співпраця</small>
+                        </div>
+                    </article>
+
+                    <!-- News Item 4 -->
+                    <article class="card article-card" data-category="events">
+                        <div class="card-header">
+                            <h3 class="card-title" style="margin: 0; color: var(--text-light);">Конференція з питань військового права</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-date"><i class="fas fa-calendar"></i> 10 листопада 2025</p>
+                            <p class="card-text">
+                                Юридичне управління організувало міжнародну конференцію з актуальних питань військового та 
+                                гуманітарного права. У заході взяли участь експерти з 12 країн.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <small class="text-muted"><i class="fas fa-tag"></i> Заходи</small>
+                        </div>
+                    </article>
+
+                    <!-- News Item 5 -->
+                    <article class="card article-card" data-category="updates">
+                        <div class="card-header">
+                            <h3 class="card-title" style="margin: 0; color: var(--text-light);">Запровадження новітніх технологій</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-date"><i class="fas fa-calendar"></i> 1 листопада 2025</p>
+                            <p class="card-text">
+                                Упровадження системи електронного документообігу у Юридичному управлінні ЗСУ дозволило скоротити 
+                                термін обробки документів на 40% та підвищити рівень безпеки інформації.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <small class="text-muted"><i class="fas fa-tag"></i> Оновлення</small>
+                        </div>
+                    </article>
+
+                    <!-- News Item 6 -->
+                    <article class="card article-card" data-category="cooperation">
+                        <div class="card-header">
+                            <h3 class="card-title" style="margin: 0; color: var(--text-light);">Стипендіальна програма для студентів</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-date"><i class="fas fa-calendar"></i> 20 жовтня 2025</p>
+                            <p class="card-text">
+                                Запущена стипендіальна програма для студентів спеціальностей "Право" та "Міжнародне право" 
+                                у провідних навчальних закладах України.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-white">
+                            <small class="text-muted"><i class="fas fa-tag"></i> Співпраця</small>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-section">
+                    <h5 class="footer-title">Про сайт</h5>
+                    <p>Офіційний інформаційний портал Юридичного управління Збройних Сил України.</p>
+                </div>
+                <div class="col-md-4 footer-section">
+                    <h5 class="footer-title">Швидкі посилання</h5>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="about.html" class="footer-link">Про нас</a></li>
+                        <li><a href="documents.html" class="footer-link">Документи</a></li>
+                        <li><a href="contacts.html" class="footer-link">Контакти</a></li>
+                        <li><a href="#">Карта сайту</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 footer-section">
+                    <h5 class="footer-title">Контактна інформація</h5>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> м. Київ, Україна<br>
+                        <i class="fas fa-envelope"></i> <a href="mailto:info@cju.gov.ua" class="footer-link">info@cju.gov.ua</a><br>
+                        <i class="fas fa-phone"></i> +38 (44) XXX-XX-XX
+                    </p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="copyright">
+                &copy; 2025 Юридичне управління Збройних Сил України. Всі права захищені.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        function filterNews(category) {
+            const newsItems = document.querySelectorAll('[data-category]');
+            const buttons = document.querySelectorAll('.btn-outline-primary');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter news
+            newsItems.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
